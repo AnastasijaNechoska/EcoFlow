@@ -3,6 +3,7 @@
 > Platforma za vizualizacijo okoljskih podatkov in priporočanje ekološko prijaznih poti v Sloveniji.
 
 ### 🌱 Dobrodošli v EcoFlow!
+🔗 **Live demo:** https://your-actual-render-url.onrender.com
 
 Odkrijte, načrtujte in raziskujte: izkoristite moč okoljskih podatkov za bolj zeleno pot! 🚴‍♀️🌳
 
